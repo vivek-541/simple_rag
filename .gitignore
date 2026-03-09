@@ -1,4 +1,4 @@
-# Python-generated files
+# Python
 __pycache__/
 *.py[oc]
 build/
@@ -8,6 +8,15 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Data
+data/
+
+# Vector databases
+vector_stores/
+
+# Jupyter
+*.ipynb_checkpoints
 
 # Ignore specific notebook
 testing2_0.ipynb
